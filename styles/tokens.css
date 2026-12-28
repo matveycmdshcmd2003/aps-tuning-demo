@@ -1,0 +1,125 @@
+/* Design tokens — Forged Carbon Lab & Anodized Vermilion */
+:root {
+  /* Deep forged carbon graphite */
+  --carbon-950: #0e1015;
+  --carbon-900: #151821;
+  --carbon-850: #1d212d;
+  --carbon-line: rgba(244, 246, 250, 0.12);
+  --carbon-line-strong: rgba(244, 246, 250, 0.24);
+
+  /* Cool architectural titanium white */
+  --titanium-50: #f2f4f8;
+  --titanium-100: #e6eaf1;
+  --titanium-200: #d6dce6;
+  --titanium-line: rgba(14, 17, 23, 0.11);
+  --titanium-line-strong: rgba(14, 17, 23, 0.24);
+
+  /* Inks (WCAG AA+) */
+  --ink-on-dark: #f4f6fa;
+  --ink-on-dark-muted: rgba(244, 246, 250, 0.74);
+  --ink-on-dark-subtle: rgba(244, 246, 250, 0.56);
+
+  --ink-on-light: #0e1117;
+  --ink-on-light-muted: rgba(14, 17, 23, 0.72);
+  --ink-on-light-subtle: rgba(14, 17, 23, 0.56);
+
+  /* Single disciplined Anodized Caliper Vermilion accent */
+  --vermilion-on-dark: #ef603a;
+  --vermilion-on-dark-deep: #cf4420;
+  --vermilion-on-light: #c43d18;
+  --vermilion-tint-dark: rgba(239, 96, 58, 0.16);
+  --vermilion-tint-light: rgba(196, 61, 24, 0.09);
+
+  /* Typography — Unbounded scaled carefully for wide Cyrillic glyphs */
+  --font-display: 'Unbounded', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: 'Onest', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1rem;
+  --text-md: 1.0625rem;
+  --text-lg: clamp(1rem, 1.25vw, 1.1875rem);
+  --text-xl: clamp(1.25rem, 2vw, 1.65rem);
+  --text-2xl: clamp(1.35rem, 2.6vw, 2.25rem);
+  --text-hero: clamp(1.5rem, 3.3vw, 3.05rem);
+
+  /* Spacing */
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4.5rem;
+  --space-9: clamp(4.25rem, 7.5vw, 6.75rem);
+
+  --container-max: 1280px;
+  --container-pad: clamp(1.15rem, 4vw, 3rem);
+  --header-height: 4.6rem;
+
+  /* Sculpted rounded radii */
+  --radius-sm: 14px;
+  --radius-md: 20px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-sm: 0 2px 10px rgba(14, 16, 21, 0.08);
+  --shadow-btn-vermilion: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 10px 26px -10px rgba(232, 85, 46, 0.58);
+  --shadow-btn-dark: inset 0 1px 0 rgba(255, 255, 255, 0.14), 0 10px 24px -10px rgba(14, 16, 21, 0.45);
+  --shadow-card: 0 14px 36px -14px rgba(14, 16, 21, 0.16);
+  --shadow-lg: 0 28px 64px -16px rgba(0, 0, 0, 0.48);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-press: 120ms;
+  --dur-ui: 200ms;
+  --dur-panel: 340ms;
+  --dur-reveal: 520ms;
+
+  /* Layers */
+  --z-header: 40;
+  --z-sticky-bar: 50;
+  --z-backdrop: 80;
+  --z-drawer: 90;
+  --z-toast: 110;
+}
+
+::selection {
+  background: var(--vermilion-on-dark);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--vermilion-on-dark);
+  outline-offset: 3px;
+}
+
+.surface-light :focus-visible,
+.summary-card :focus-visible {
+  outline-color: var(--vermilion-on-light);
+}
+
+html {
+  scrollbar-color: rgba(239, 96, 58, 0.45) #0e1015;
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #151821;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(239, 96, 58, 0.4);
+  border: 2px solid #151821;
+  border-radius: 999px;
+}
+@media (hover: hover) and (pointer: fine) {
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(239, 96, 58, 0.68);
+  }
+}

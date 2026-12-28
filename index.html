@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0e1015" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#0e1015" />
+  <meta name="description" content="Аквапринт Студия APS-tuning в Москве (1-й Силикатный пр., 25, стр. 1). Аквапринт под карбон и дерево, покрасочная камера, антихром, хромирование, реставрация рулей и лазерная гравировка кнопок. Гарантия от 12 месяцев." />
+  <title>APS-tuning — Аквапринт Студия в Москве (1-й Силикатный пр., 25)</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="./assets/images/hero-carbon-cockpit.jpg" />
+  <link rel="stylesheet" href="./styles/tokens.css" />
+  <link rel="stylesheet" href="./styles/main.css" />
+
+  <script defer src="./data/studio-config.js"></script>
+  <script defer src="./scripts/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top" aria-label="APS-tuning — наверх">
+        <svg class="brand-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z" />
+          <path d="m8 12 4-2.5 4 2.5-4 2.5-4-2.5Z" />
+        </svg>
+        <span>APS-tuning</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a class="nav-link" href="#textures">Текстуры</a>
+        <a class="nav-link" href="#booth">Камера</a>
+        <a class="nav-link" href="#specialty">Спецработы</a>
+        <a class="nav-link" href="#calculator">Цены</a>
+        <a class="nav-link" href="#location">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79031079197">+7 (903) 107-91-97</a>
+        <button class="btn btn-primary btn-sm header-cta" type="button" data-open-booking>Оценить по фото</button>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16" /><path d="M4 12h16" /><path d="M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- SECTION 1 — Hero -->
+    <section class="hero" id="top" aria-labelledby="heroTitle">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1 class="hero-title hero-anim hero-anim-1" id="heroTitle">Аквапринт, покраска в камере и реставрация в Москве</h1>
+          <p class="hero-desc hero-anim hero-anim-2">
+            Декорируем детали под карбон, дерево и титан, делаем антихром, хромирование, лазерную гравировку кнопок и срочный окрас от 1 дня с гарантией от 12 месяцев.
+          </p>
+
+          <div class="hero-intents hero-anim hero-anim-3" role="group" aria-label="Выберите задачу">
+            <button class="intent-chip is-active" type="button" data-hero-intent="aqua">Салон под карбон</button>
+            <button class="intent-chip" type="button" data-hero-intent="antichrome">Антихром и диски</button>
+            <button class="intent-chip" type="button" data-hero-intent="steering">Руль под ключ</button>
+            <button class="intent-chip" type="button" data-hero-intent="b2b">Срочно / B2B</button>
+          </div>
+
+          <div class="hero-ctas hero-anim hero-anim-3">
+            <button class="btn btn-primary" type="button" id="heroCalcBtn">
+              <span>Рассчитать стоимость</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </button>
+            <a class="btn btn-secondary" href="https://t.me/aquaprintstudio" target="_blank" rel="noopener noreferrer">Telegram @aquaprintstudio</a>
+          </div>
+
+          <p class="hero-note hero-anim hero-anim-3">1-й Силикатный пр., 25, стр. 1 · Производство ежедневно 10:00–19:00</p>
+        </div>
+
+        <div class="hero-visual hero-anim hero-anim-2">
+          <img
+            src="./assets/images/hero-carbon-cockpit.jpg"
+            alt="Центральная консоль спорткара с отделкой под карбон и красной анодированной кнопкой"
+            width="1200"
+            height="1380"
+            fetchpriority="high"
+          />
+          <div class="hero-visual-bar">
+            <span>Срочная покраска от 1 дня</span>
+            <strong>Гарантия от 12 мес.</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-strip">
+        <div class="container hero-strip-grid">
+          <div><span class="strip-val">5.0 · Хорошее место</span><span class="strip-cap">Отметка на Яндекс.Картах</span></div>
+          <div><span class="strip-val">Своя камера окраски</span><span class="strip-cap">Фильтрация пыли и авто-сушка</span></div>
+          <div><span class="strip-val">м. Хорошёвская</span><span class="strip-cap">1-й Силикатный пр., 25, стр. 1</span></div>
+          <div><span class="strip-val">от 6–9 ₽ / см²</span><span class="strip-cap">Честный расчёт по фото</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — Interactive Hydrographics Texture & Lacquer Studio (Titanium White) -->
+    <section class="section surface-light" id="textures" aria-labelledby="texturesTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="texturesTitle">Лаборатория фактур и расчёт аквапринта по площади</h2>
+          <p class="section-lead">
+            Примерьте текстуру, финишный лак и примерную площадь деталей — калькулятор сразу посчитает ориентир цены и добавит позицию в общую заявку.
+          </p>
+        </div>
+
+        <div class="studio-grid">
+          <div class="swatch-stage reveal">
+            <div class="swatch-plate swatch-twill-carbon finish-gloss" id="swatchPlate" role="img" aria-label="Предпросмотр выбранной текстуры аквапринта">
+              <div class="swatch-sheen"></div>
+            </div>
+            <div class="swatch-meta-bar">
+              <div><span class="swatch-meta-k">Тариф за см²</span><span class="swatch-meta-v" id="swatchRate">7 ₽/см²</span></div>
+              <div><span class="swatch-meta-k">Базовый тон</span><span class="swatch-meta-v" id="swatchBase">Графит</span></div>
+              <div><span class="swatch-meta-k">Защита</span><span class="swatch-meta-v" id="swatchWear">2K лак</span></div>
+            </div>
+          </div>
+
+          <div class="studio-controls reveal reveal-d1">
+            <div class="ctrl-group">
+              <span class="ctrl-label">Фактура покрытия</span>
+              <div class="pill-row" id="textureChoices" role="group" aria-label="Выбор текстуры"></div>
+              <p class="section-lead" id="swatchNote" style="margin-top:0.25rem; font-size:0.9rem;"></p>
+            </div>
+
+            <div class="ctrl-group">
+              <span class="ctrl-label">Финишный лак</span>
+              <div class="pill-row" id="finishChoices" role="group" aria-label="Выбор лака"></div>
+            </div>
+
+            <div class="area-slider-wrap">
+              <div class="area-head">
+                <label class="ctrl-label" for="areaSlider">Ориентировочная площадь деталей</label>
+                <span class="area-val" id="areaValue">900 см²</span>
+              </div>
+              <input class="area-slider" id="areaSlider" type="range" min="200" max="5000" step="50" value="900" />
+              <div class="pill-row" id="areaPresets"></div>
+            </div>
+
+            <div class="swatch-result">
+              <div>
+                <span class="swatch-result-price" id="swatchTotal">от 6 300 ₽</span>
+                <span class="swatch-result-note">Точную площадь считаем по фото детали</span>
+              </div>
+              <button class="btn btn-accent" type="button" id="addCustomAquaBtn">Добавить аквапринт в смету</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — Isolated Spray Booth & Workshop Showcase (Forged Carbon) -->
+    <section class="section surface-dark" id="booth" aria-labelledby="boothTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="boothTitle">Покрасочная камера и ключевые направления</h2>
+          <p class="section-lead">
+            Переключайте разделы ниже — каждая услуга синхронизирована с калькулятором сметы и отправляется менеджеру Сергею одним нажатием.
+          </p>
+        </div>
+
+        <div class="booth-tabs" id="boothTabs" role="tablist" aria-label="Направления APS-tuning"></div>
+
+        <div class="booth-panel reveal" id="boothPanel" aria-live="polite">
+          <div class="booth-media">
+            <img id="boothImg" src="./assets/images/paint-booth.jpg" alt="Покраска кузовного элемента в чистой изолированной камере" width="1400" height="960" loading="lazy" decoding="async" />
+          </div>
+          <div class="booth-body">
+            <h3 class="booth-title" id="boothHeading"></h3>
+            <p class="booth-text" id="boothText"></p>
+            <div class="booth-points" id="boothPoints"></div>
+            <div class="booth-actions" id="boothActions"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — Specialty Works Ledger (Titanium White) -->
+    <section class="section surface-light" id="specialty" aria-labelledby="specialtyTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="specialtyTitle">Редкие задачи, которые закрываем под ключ</h2>
+          <p class="section-lead">
+            Не только тюнинг автомобилей: берёмся за восстановление кнопок, 3D-печать, мебель и серийную покраску для производственных предприятий.
+          </p>
+        </div>
+        <div class="spec-grid" id="specGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — Price Configurator (Forged Carbon + Inverted White Summary Card) -->
+    <section class="section surface-dark-alt" id="calculator" aria-labelledby="calcTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="calcTitle">Калькулятор услуг и быстрая заявка</h2>
+          <p class="section-lead">
+            Отметьте нужные позиции или выберите готовый комплекс. Готовое сообщение сразу откроется в Telegram (@aquaprintstudio) или WhatsApp.
+          </p>
+        </div>
+
+        <div class="calc-top">
+          <div class="presets-row" id="presetsRow" aria-label="Готовые комплексы"></div>
+        </div>
+
+        <div class="cat-tabs" id="catTabs" role="tablist" aria-label="Категории услуг"></div>
+
+        <div class="calc-grid">
+          <div class="service-ledger" id="serviceLedger" role="region" aria-label="Список услуг"></div>
+
+          <aside class="summary-card" aria-label="Итог заявки">
+            <h3 class="summary-title">Ваш расчёт</h3>
+            <p class="summary-sub">APS-tuning · гарантия от 12 мес.</p>
+
+            <div class="summary-items" id="summaryItems" aria-live="polite"></div>
+
+            <div class="summary-totals">
+              <span>Ориентировочно</span>
+              <span class="summary-total-val" id="summaryTotal">0 ₽</span>
+            </div>
+            <p class="summary-dur" id="summaryDuration">Отметьте услуги слева</p>
+
+            <div class="summary-model">
+              <label for="calcObjectInput">Авто / деталь (необязательно)</label>
+              <input class="summary-input" id="calcObjectInput" type="text" placeholder="Например, руль BMW X5 или 4 диска R19" autocomplete="off" />
+            </div>
+
+            <div class="summary-actions">
+              <a class="btn btn-accent btn-full" id="calcTgLink" href="https://t.me/aquaprintstudio" target="_blank" rel="noopener noreferrer">Отправить расчёт в Telegram</a>
+              <div class="summary-sub-actions">
+                <a class="btn btn-secondary btn-sm" id="calcWaLink" href="https://wa.me/79031079197" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                <button class="btn btn-secondary btn-sm" id="calcCopyBtn" type="button">Скопировать</button>
+              </div>
+              <button class="btn btn-ghost btn-sm btn-full" id="calcClearBtn" type="button">Очистить список</button>
+            </div>
+
+            <p class="summary-note">
+              Точную сумму менеджер Сергей назовёт по фото деталей — обычно в течение нескольких минут.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — Chronological Process (1–4, Titanium White) -->
+    <section class="section surface-light" id="process" aria-labelledby="processTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="processTitle">Этапы работы в студии</h2>
+          <p class="section-lead">Прозрачный процесс от фото в мессенджере до выдачи с гарантией от 12 месяцев.</p>
+        </div>
+        <ol class="process-list" id="processList"></ol>
+      </div>
+    </section>
+
+    <!-- SECTION 7 — Reputation 5.0 (Forged Carbon) -->
+    <section class="section surface-dark" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="reviewsTitle">Рейтинг 5.0 и «Хорошее место»</h2>
+          <p class="section-lead">Сводка ключевых тем из реальных отзывов клиентов APS-tuning на Яндекс.Картах.</p>
+        </div>
+
+        <div class="rep-grid reveal">
+          <div>
+            <span class="rating-num">5.0</span>
+            <div class="rating-stars" aria-label="Рейтинг 5 из 5 звёзд">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5-4.8-4.6 6.6-.9L12 2.5Z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5-4.8-4.6 6.6-.9L12 2.5Z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5-4.8-4.6 6.6-.9L12 2.5Z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5-4.8-4.6 6.6-.9L12 2.5Z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5-4.8-4.6 6.6-.9L12 2.5Z"/></svg>
+            </div>
+            <p class="rating-caption">Обладатель отметки «Хорошее место» на Яндекс.Картах — сотни довольных автовладельцев.</p>
+            <div style="margin-top:1.5rem;">
+              <a class="btn btn-primary" href="https://yandex.ru/maps/org/akvaprint_studiya_aps_tuning/85156393235" target="_blank" rel="noopener noreferrer">
+                <span>Читать отзывы на картах</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="review-themes" id="reviewThemes"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 — Location, Manager & Map (Titanium White) -->
+    <section class="section surface-light" id="location" aria-labelledby="locationTitle">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="locationTitle">Студия на 1-м Силикатном, 25</h2>
+          <p class="section-lead">Рядом со станциями метро «Хорошёвская», «Хорошёво» и «Звенигородская». Приём по предварительной записи.</p>
+        </div>
+
+        <div class="location-grid">
+          <div class="location-info reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-label">Адрес</span>
+                <div class="contact-line">
+                  <span class="contact-val">1-й Силикатный пр., 25, стр. 1</span>
+                  <button class="copy-pill" type="button" id="copyAddressBtn">Скопировать</button>
+                </div>
+                <span class="contact-label">2 этаж, офис 13 · Москва</span>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">Телефон и мессенджеры</span>
+                <div class="contact-line">
+                  <a class="contact-val" href="tel:+79031079197">+7 (903) 107-91-97</a>
+                  <a class="contact-label" href="mailto:kolleso2009@yandex.ru">kolleso2009@yandex.ru</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-label">График</span>
+                <span class="contact-val">Производство: 10:00–19:00 (ежедневно)</span>
+                <span class="contact-label">Офис: Пн–Пт 10:00–19:00</span>
+              </div>
+            </div>
+
+            <div class="manager-card">
+              <strong>Стахов Сергей</strong> — менеджер по работе с клиентами. Отправьте фото деталей в Telegram или WhatsApp для быстрого и точного расчёта стоимости.
+            </div>
+
+            <div class="location-ctas">
+              <button class="btn btn-accent" type="button" data-open-booking>Оценить детали по фото</button>
+              <a class="btn btn-secondary" href="https://wa.me/79031079197" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="map-box reveal reveal-d1">
+            <iframe
+              class="map-iframe"
+              title="Карта проезда: APS-tuning, 1-й Силикатный проезд, 25, стр. 1"
+              src="https://yandex.ru/map-widget/v1/?ll=37.509245%2C55.770720&amp;z=16&amp;pt=37.509245%2C55.770720%2Cpm2rdl"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+            <div class="map-bar">
+              <span class="mono">55.7707° N, 37.5092° E</span>
+              <a class="map-route" href="https://yandex.ru/maps/org/akvaprint_studiya_aps_tuning/85156393235" target="_blank" rel="noopener noreferrer">Построить маршрут →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-links">
+        <a href="#textures">Текстуры</a>
+        <a href="#booth">Камера</a>
+        <a href="#specialty">Спецработы</a>
+        <a href="#calculator">Цены</a>
+        <a href="https://t.me/aquaprintstudio" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://wa.me/79031079197" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="https://yandex.ru/maps/org/akvaprint_studiya_aps_tuning/85156393235" target="_blank" rel="noopener noreferrer">Яндекс.Карты</a>
+      </div>
+      <p class="footer-copy">© 2026 APS-tuning · Москва, 1-й Силикатный пр., 25, стр. 1</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky bar -->
+  <div class="mobile-bar" id="mobileBar" aria-hidden="true">
+    <div>
+      <span class="mobile-bar-count" id="mobileBarCount">0 позиций</span>
+      <span class="mobile-bar-total" id="mobileBarTotal">0 ₽</span>
+    </div>
+    <button class="btn btn-primary btn-sm" type="button" id="mobileBarBtn">К смете</button>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+  <aside class="drawer" id="mobileNavDrawer" role="dialog" aria-modal="true" aria-labelledby="mobileNavTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="mobileNavTitle">Меню</h2>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Закрыть меню">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <nav class="drawer-nav" aria-label="Мобильная навигация">
+        <a href="#textures" data-close-drawer>Текстуры и расчёт см²</a>
+        <a href="#booth" data-close-drawer>Покрасочная камера</a>
+        <a href="#specialty" data-close-drawer>Спецработы и B2B</a>
+        <a href="#calculator" data-close-drawer>Калькулятор цен</a>
+        <a href="#process" data-close-drawer>Этапы работы</a>
+        <a href="#reviews" data-close-drawer>Отзывы 5.0</a>
+        <a href="#location" data-close-drawer>Контакты</a>
+      </nav>
+      <div>
+        <a class="contact-val" href="tel:+79031079197">+7 (903) 107-91-97</a>
+        <p class="contact-label">Производство ежедневно 10:00–19:00</p>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <button class="btn btn-primary btn-full" type="button" data-open-booking>Оценить детали по фото</button>
+      <a class="btn btn-secondary btn-full" href="https://t.me/aquaprintstudio" target="_blank" rel="noopener noreferrer">Telegram @aquaprintstudio</a>
+    </div>
+  </aside>
+
+  <aside class="drawer" id="bookingDrawer" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" aria-hidden="true">
+    <div class="drawer-header">
+      <h2 class="drawer-title" id="bookingTitle">Расчёт и запись в APS-tuning</h2>
+      <button class="drawer-close" type="button" data-close-drawer aria-label="Закрыть окно">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <div class="drawer-summary">
+        <span>Выбрано в расчёте:</span>
+        <strong id="drawerSelectedSummary">Уточним по фото</strong>
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="bookName">Ваше имя</label>
+        <input class="form-input" id="bookName" type="text" placeholder="Например, Алексей" autocomplete="name" />
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="bookItem">Что нужно обработать</label>
+        <input class="form-input" id="bookItem" type="text" placeholder="Например, руль и вставки торпедо BMW" autocomplete="off" />
+      </div>
+      <div class="form-field">
+        <label class="form-label" for="bookNote">Пожелания по текстуре / срокам</label>
+        <textarea class="form-textarea" id="bookNote" placeholder="Нужен матовый кованый карбон, желательно за 2 дня"></textarea>
+      </div>
+    </div>
+    <div class="drawer-footer">
+      <a class="btn btn-primary btn-full" id="bookTgSend" href="https://t.me/aquaprintstudio" target="_blank" rel="noopener noreferrer">Открыть заявку в Telegram</a>
+      <a class="btn btn-secondary btn-full" id="bookWaSend" href="https://wa.me/79031079197" target="_blank" rel="noopener noreferrer">Отправить в WhatsApp</a>
+      <a class="btn btn-ghost btn-sm btn-full" href="tel:+79031079197">Позвонить: +7 (903) 107-91-97</a>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
